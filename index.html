@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حجز موعد مناقشة المشروع</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎓 نظام حجز مواعيد مناقشة المشاريع</h1>
+  <p>جامعة الأقصى - نظم المعلومات الإدارية</p>
+</header>
+
+<main>
+  <div class="steps">
+    <span id="step1-ind" class="step active">1- المساق</span>
+    <span id="step2-ind" class="step">2- المحاضر</span>
+    <span id="step3-ind" class="step">3- اليوم</span>
+    <span id="step4-ind" class="step">4- الفترة</span>
+  </div>
+
+  <section id="stage-course">
+    <h2>اختر المساق</h2>
+    <div id="courses-list" class="cards"></div>
+  </section>
+
+  <section id="stage-lecturer" class="hidden">
+    <h2>اختر المحاضر</h2>
+    <div id="lecturers-list" class="cards"></div>
+    <button class="back-btn" onclick="goBack(1)">⬅ رجوع</button>
+  </section>
+
+  <section id="stage-day" class="hidden">
+    <h2>اختر يوم المناقشة</h2>
+    <div id="days-list" class="cards"></div>
+    <button class="back-btn" onclick="goBack(2)">⬅ رجوع</button>
+  </section>
+
+  <section id="stage-slot" class="hidden">
+    <h2>اختر الفترة الزمنية</h2>
+    <p>مدة الفترة 20 دقيقة | استراحة من 11:00 إلى 12:00</p>
+    <div id="slots-list" class="slots"></div>
+    <button class="back-btn" onclick="goBack(3)">⬅ رجوع</button>
+
+    <form id="booking-form" class="hidden">
+      <h3>بيانات الطالب</h3>
+      <p>الموعد المختار: <b id="selected-slot-text"></b></p>
+
+      <label>الاسم الكامل *</label>
+      <input type="text" id="studentName" required minlength="3" maxlength="100" placeholder="مثال: أحمد محمد علي">
+      <small class="error" id="err-name"></small>
+
+      <label>الرقم الجامعي *</label>
+      <input type="text" id="studentId" required pattern="[0-9]{10}" maxlength="10" placeholder="مثال: 20260001">
+      <small class="error" id="err-id"></small>
+
+      <label>البريد الإلكتروني *</label>
+      <input type="email" id="studentEmail" required maxlength="100" placeholder="student@example.com">
+      <small class="error" id="err-email"></small>
+
+      <label>عنوان المشروع *</label>
+      <input type="text" id="projectTitle" required minlength="5" maxlength="100" placeholder="مثال: نظام إدارة المكتبة">
+      <small class="error" id="err-title"></small>
+
+      <button type="submit" class="confirm-btn">تأكيد الحجز ✅</button>
+      <p id="success-msg" class="success"></p>
+    </form>
+  </section>
+</main>
+
+<footer>مشروع تصميم وإدارة مواقع الإنترنت 1 © 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

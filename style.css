@@ -1,0 +1,29 @@
+* { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body { background: #f2f4f8; margin: 0; color: #222; }
+header { background: #1e3a5f; color: white; text-align: center; padding: 25px 15px; }
+header p { color: #cfe0f5; margin: 5px 0 0; }
+main { max-width: 800px; margin: 25px auto; padding: 0 15px; }
+.steps { display: flex; gap: 8px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap; }
+.step { background: #ddd; padding: 8px 14px; border-radius: 20px; font-size: 14px; }
+.step.active { background: #1e3a5f; color: white; font-weight: bold; }
+section { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.card { border: 2px solid #e0e0e0; border-radius: 10px; padding: 15px; cursor: pointer; text-align: center; background: #fafafa; }
+.card:hover { border-color: #1e3a5f; background: #eef4ff; }
+.card h3 { margin: 0 0 5px; }
+.card p { margin: 0; color: #666; font-size: 14px; }
+.slots { display: flex; flex-wrap: wrap; gap: 10px; margin: 15px 0; }
+.slot { padding: 10px 14px; border-radius: 8px; border: 1px solid #ccc; cursor: pointer; background: #e8f5e9; }
+.slot.booked { background: #ffdddd; color: #999; cursor: not-allowed; text-decoration: line-through; }
+.slot.selected { background: #1e3a5f; color: white; }
+.break-label { width: 100%; background: #fff3cd; padding: 8px; border-radius: 8px; text-align: center; margin: 5px 0; font-size: 14px; }
+form { margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input { width: 100%; padding: 11px; margin-top: 5px; border: 1px solid #ccc; border-radius: 8px; }
+.back-btn { margin-top: 15px; padding: 9px 16px; border: none; background: #eee; border-radius: 8px; cursor: pointer; }
+.confirm-btn { margin-top: 18px; width: 100%; padding: 13px; background: #1e8a4c; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: bold; }
+.error { color: red; font-size: 13px; }
+.success { color: green; font-weight: bold; text-align: center; }
+.hidden { display: none; }
+footer { text-align: center; padding: 20px; color: #888; font-size: 14px; }
+@media (max-width: 600px) { .cards { grid-template-columns: 1fr; } }
